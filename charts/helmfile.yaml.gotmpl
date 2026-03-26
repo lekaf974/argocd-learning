@@ -1,0 +1,11 @@
+repositories:
+  - name: argo-operator
+    url: https://argoproj.github.io/argo-helm
+
+releases:
+  - name: argocd
+    namespace: argocd
+    createNamespace: true
+    chart: argo-operator/argo-cd
+    values: 
+      - ./values/argocd-ha.yaml.gotmpl
